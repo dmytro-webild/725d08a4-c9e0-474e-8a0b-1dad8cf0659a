@@ -59,13 +59,13 @@ const NavbarCentered = ({ logo, navItems, ctaButton }: NavbarCenteredProps) => {
         <div className="relative mx-auto flex items-center justify-between h-full w-content-width">
           <a href="/" className="text-xl font-medium text-foreground">{logo}</a>
 
-          <div className="hidden md:flex absolute left-1/2 -translate-x-1/2 items-center gap-6">
+          <div className="hidden md:flex absolute left-1/2 -translate-x-1/2 items-center gap-6 bg-white/90 backdrop-blur-md px-6 py-2 rounded-full shadow-sm border border-slate-200/60">
             {navItems.map((item) => (
               <a
                 key={item.name}
                 href={item.href}
                 onClick={(e) => handleNavClick(e, item.href)}
-                className="text-base text-foreground hover:opacity-70 transition-opacity"
+                className="text-base font-medium text-slate-900 hover:opacity-70 transition-opacity"
               >
                 {item.name}
               </a>
