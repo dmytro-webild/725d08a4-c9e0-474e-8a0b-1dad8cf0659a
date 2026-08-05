@@ -20,7 +20,7 @@ export default function HeroSection(): React.JSX.Element {
             text: "Learn More",
             href: "#services",
           }}
-          imageSrc="http://img.b2bpic.net/free-photo/optical-fiber-background_23-2149301538.jpg"
+          imageSrc="https://picsum.photos/seed/1001239002/1200/800"
           textAnimation="fade-blur"
         />
         </SectionErrorBoundary>
