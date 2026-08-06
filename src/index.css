@@ -29,7 +29,7 @@
   background-color: var(--primary-cta);
   color: var(--primary-cta-text);
   box-shadow: 0 0 20px rgba(37, 99, 235, 0.6), 0 0 40px rgba(37, 99, 235, 0.3);
-
+  animation: glow-pulse 2s infinite alternate ease-in-out;
   transition: all 0.3s ease-in-out;
 }
 
