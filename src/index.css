@@ -14,28 +14,6 @@
   --secondary-cta-text: #09090b;
   --accent: #71717a;
   --background-accent: #2563eb;
-}
-
-@keyframes glow-pulse {
-  0% {
-    box-shadow: 0 0 15px rgba(37, 99, 235, 0.4), 0 0 30px rgba(37, 99, 235, 0.2);
-  }
-  100% {
-    box-shadow: 0 0 30px rgba(37, 99, 235, 0.9), 0 0 60px rgba(37, 99, 235, 0.6);
-  }
-}
-
-.primary-button {
-  background-color: var(--primary-cta);
-  color: var(--primary-cta-text);
-  box-shadow: 0 0 20px rgba(37, 99, 235, 0.6), 0 0 40px rgba(37, 99, 235, 0.3);
-
-  transition: all 0.3s ease-in-out;
-}
-
-.primary-button:hover {
-  box-shadow: 0 0 35px rgba(37, 99, 235, 1), 0 0 70px rgba(37, 99, 235, 0.8);
-}
 
   /* @layout/border-radius/rounded */
   --radius: 0.5rem;
